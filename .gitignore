@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (optional – keep or ignore)
+# models/
+
+# Outputs (allow only images)
+outputs/*
+!outputs/*.png
+!outputs/*.jpg
+!outputs/*.jpeg
+
+# Logs / temp
+*.log
